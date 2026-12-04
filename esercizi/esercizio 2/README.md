@@ -19,10 +19,10 @@ Una pagina sola, scritta solo in HTML e CSS, senza JavaScript, che raccoglie que
 | `dati/schema.csv` | La scheda del dataset: i campi, con tipo, obbligo, vocabolario, Dublin Core e CIDOC-CRM/LRMoo |
 | `dati/collezione.csv` | I dati completi in CSV, con la classe RDF di ogni record |
 | `dati/collezione.json` | I dati completi in JSON, con i collegamenti |
-| `dati/pianto-antico-dc.xml` | La scheda in Dublin Core |
+| `dati/diluvio-universale-dc.xml` | La scheda in Dublin Core |
 | `dati/collegamenti.ttl` | La scheda e i collegamenti in RDF (Turtle) |
-| `tei/pianto-antico.xml` | L'edizione XML/TEI |
-| `tei/pianto-antico.css` | Il foglio di stile dell'edizione |
+| `tei/diluvio-universale.xml` | L'edizione XML/TEI |
+| `tei/diluvio-universale.css` | Il foglio di stile dell'edizione |
 
 ## Come si usa
 
