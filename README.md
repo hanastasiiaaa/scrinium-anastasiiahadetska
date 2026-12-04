@@ -1,6 +1,6 @@
 # Scrinium: letteratura e arte russa
 
-Catalogo digitale dedicato al dialogo tra parola e immagine nella cultura russa tra Settecento e primo Novecento. Raccoglie dodici schede — divise equamente tra poesia e arti figurative — messe in relazione per affinità tematiche, visive e storico-culturali.
+Catalogo digitale dedicato al dialogo tra parola e immagine nella cultura russa tra Settecento e primo Novecento. Raccoglie dodici schede, divise equamente tra poesia e arti figurative, messe in relazione per affinità tematiche, visive e storico-culturali.
 
 Indirizzo del sito: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/kit-scrinium/
 
