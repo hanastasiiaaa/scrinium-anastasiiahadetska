@@ -1,0 +1,21 @@
+{
+  "id": "TXT-0006",
+  "tipo": "testo",
+  "titolo": "Alla sera",
+  "autore": "Ugo Foscolo",
+  "anno": 1803,
+  "datazione": "1803",
+  "luogo": "Milano",
+  "tipologia": "Lirica",
+  "forma": "Sonetto",
+  "soggetti": [
+    "sera",
+    "morte",
+    "tempo"
+  ],
+  "descrizione": "La sera come immagine della quiete fatale e del nulla eterno.",
+  "fonte": "Poesie, Milano, 1803",
+  "licenza": "Pubblico dominio",
+  "verso": true,
+  "file_testo": "testo/alla-sera.txt"
+}

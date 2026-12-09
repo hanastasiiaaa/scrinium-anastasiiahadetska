@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio di figura maschile · Scheda</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<header>
+  <nav aria-label="Schede">
+    <a href="index.html">Esercizio 1</a>
+    <a href="testo.html">Il testo</a>
+    <a href="oggetto.html" aria-current="page">L'oggetto</a>
+  </nav>
+  <p class="occhiello">Esercizio 1 · Scheda di un oggetto</p>
+  <h1>Studio di figura maschile</h1>
+  <p class="autore">Ambito carraccesco, ultimo decennio del XVI secolo</p>
+</header>
+
+<main>
+
+  <!-- ===================== L'IMMAGINE ===================== -->
+  <section>
+    <figure>
+      <img src="immagini/studio-figura-maschile.jpg"
+       alt="Disegno a sanguigna su carta raffigurante uno studio di nudo maschile seduto, visto di tre quarti di spalle, con uno schizzo appena accennato sulla destra">
+      <figcaption>Annibale Carraci, riproduzione fotografica di autore sconosciuto, via Wikimedia Commons (File:Carracci,_Annibale_-_Studio_di_nudo.jpg), Pubblico dominio</figcaption>
+    </figure>
+
+  </section>
+
+  <!-- ===================== I METADATI ===================== -->
+  <section>
+    <h2>La scheda</h2>
+    <dl class="metadati">
+      <dt>Identificativo</dt><dd>OGG-0012</dd>
+      <dt>Tipo</dt><dd>oggetto</dd>
+      <dt>Titolo</dt><dd>Studio di figura maschile</dd>
+      <dt>Autore</dt><dd>Ambito carraccesco</dd>
+      <dt>Datazione</dt><dd>ultimo decennio del XVI secolo</dd>
+      <dt>Luogo</dt><dd>Bologna</dd>
+      <dt>Tipologia</dt><dd>Disegno</dd>
+      <dt>Materia e tecnica</dt><dd>Sanguigna su carta vergellata</dd>
+      <dt>Dimensioni</dt><dd>mm 410 × 270</dd>
+      <dt>Stato di conservazione</dt><dd>Buono</dd>
+      <dt>Soggetti</dt><dd>studio dal vero, nudo</dd>
+      <dt>Descrizione</dt><dd>Studio di nudo maschile in torsione, probabilmente preparatorio per una figura ad affresco.</dd>
+      <dt>Licenza</dt><dd>Pubblico dominio</dd>
+      <dt>Immagine</dt><dd>Fonte: Annibale Carraci, riproduzione fotografica di autore sconosciuto, via Wikimedia Commons (File:Carracci,_Annibale_-_Studio_di_nudo.jpg), Pubblico dominio</dd>
+
+    </dl>
+  </section>
+
+  <!-- ===================== I DATI ===================== -->
+  <section>
+    <h2>I dati</h2>
+    <p>La stessa scheda in formati che una macchina può leggere. Lo schema è lo stesso della scheda del testo: la colonna <code>si_applica_a</code> dice quali campi valgono per gli oggetti e quali per i testi.</p>
+    <ul class="file">
+      <li><a href="dati/schema.csv" download>schema.csv</a> <span>lo schema, comune alle due schede: un campo per riga, con tipo, obbligatorietà, a che cosa si applica e regola</span></li>
+      <li><a href="dati/oggetto.csv" download>oggetto.csv</a> <span>la scheda in CSV: una riga di intestazione e una riga di dati</span></li>
+      <li><a href="dati/oggetto.json" download>oggetto.json</a> <span>la scheda in JSON: coppie campo–valore, i soggetti come lista</span></li>
+      <li><a href="immagini/studio-figura-maschile.jpg" download>studio-figura-maschile.jpg</a> <span>l'immagine del disegno</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>Dati e immagine: Pubblico dominio. Scheda realizzata per il corso di informatica umanistica.
+    <a href="https://github.com/hanastasiiaaa/scrinium-anastasiiahadetska/tree/main/esercizi/esercizio-1">I file su GitHub</a></p>
+</footer>
+
+</body>
+</html>

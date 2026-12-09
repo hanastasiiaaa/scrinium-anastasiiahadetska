@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alla sera · Ugo Foscolo · Scheda</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+<header>
+  <nav aria-label="Schede">
+    <a href="index.html">Esercizio 1</a>
+    <a href="testo.html" aria-current="page">Il testo</a>
+    <a href="oggetto.html">L'oggetto</a>
+  </nav>
+  <p class="occhiello">Esercizio 1 · Scheda di un testo</p>
+  <h1>Alla sera</h1>
+  <p class="autore">Ugo Foscolo, 1803</p>
+</header>
+
+<main>
+
+  <!-- ===================== I METADATI ===================== -->
+  <section>
+    <h2>La scheda</h2>
+    <dl class="metadati">
+      <dt>Identificativo</dt><dd>TXT-0006</dd>
+      <dt>Tipo</dt><dd>testo</dd>
+      <dt>Titolo</dt><dd>Alla sera</dd>
+      <dt>Autore</dt><dd>Ugo Foscolo</dd>
+      <dt>Datazione</dt><dd>1803</dd>
+      <dt>Luogo</dt><dd>Milano</dd>
+      <dt>Tipologia</dt><dd>Lirica</dd>
+      <dt>Forma</dt><dd>Sonetto</dd>
+      <dt>Soggetti</dt><dd>sera, morte, tempo</dd>
+      <dt>Descrizione</dt><dd>La sera come immagine della quiete fatale e del nulla eterno.</dd>
+      <dt>Fonte</dt><dd><cite>Poesie</cite>, Milano, 1803</dd>
+      <dt>Licenza</dt><dd>Pubblico dominio</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== IL TESTO ===================== -->
+  <section>
+    <h2>Il testo</h2>
+    <ol class="versi">
+      <li>Forse perché della fatal quïete</li>
+      <li>tu sei l'imago a me sì cara vieni</li>
+      <li>o Sera! E quando ti corteggian liete</li>
+      <li>le nubi estive e i zeffiri sereni,</li>
+      <li>e quando dal nevoso aere inquïete</li>
+      <li>tenebre e lunghe all'universo meni</li>
+      <li>sempre scendi invocata, e le secrete</li>
+      <li>vie del mio cor soavemente tieni.</li>
+      <li>Vagar mi fai co' miei pensieri su l'orme</li>
+      <li>che vanno al nulla eterno; e intanto fugge</li>
+      <li>questo reo tempo, e van con lui le torme</li>
+      <li>delle cure onde meco egli si strugge;</li>
+      <li>e mentre io guardo la tua pace, dorme</li>
+      <li>quello spirto guerrier ch'entro mi rugge.</li>
+    </ol>
+  </section>
+
+  <!-- ===================== I DATI ===================== -->
+  <section>
+    <h2>I dati</h2>
+    <p>La stessa scheda in formati che una macchina può leggere. Lo schema dice quali campi ha la scheda e con quali regole si compilano.</p>
+    <ul class="file">
+      <li><a href="dati/schema.csv" download>schema.csv</a> <span>lo schema, comune alle due schede: un campo per riga, con tipo, obbligatorietà, a che cosa si applica e regola</span></li>
+      <li><a href="dati/testo.csv" download>testo.csv</a> <span>la scheda in CSV: una riga di intestazione e una riga di dati</span></li>
+      <li><a href="dati/testo.json" download>testo.json</a> <span>la scheda in JSON: coppie campo–valore, i soggetti come lista</span></li>
+      <li><a href="testo/alla-sera.txt" download>alla-sera.txt</a> <span>il testo semplice, letto da Voyant Tools</span></li>
+    </ul>
+  </section>
+
+  <!-- ===================== VOYANT TOOLS ===================== -->
+  <section>
+    <h2>Le parole del testo con Voyant Tools</h2>
+    <p>La nuvola di parole di Cirrus, uno degli strumenti di Voyant: più una parola è frequente, più è grande. Passandoci sopra con il mouse si legge quante volte compare.</p>
+    <!-- Sostituisci TUO-UTENTE/TUO-REPOSITORY con il percorso reale del tuo sito GitHub Pages -->
+    <iframe class="voyant"
+      src="https://voyant-tools.org/tool/Cirrus/?input=https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-1/testo/alla-sera.txt"
+      title="Voyant Tools, Cirrus: nuvola delle parole più frequenti di Alla sera"></iframe>
+    <p class="nota">Il testo intero in Voyant, con tutti gli strumenti:
+      <a href="https://voyant-tools.org/?input=https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-1/testo/alla-sera.txt">apri in Voyant Tools</a>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Testo di pubblico dominio. Scheda realizzata per il corso di informatica umanistica.
+    <a href="https://github.com/hanastasiiaaa/scrinium-anastasiiahadetska/tree/main/esercizi/esercizio-1">I file su GitHub</a></p>
+</footer>
+
+</body>
+</html>
