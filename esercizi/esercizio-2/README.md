@@ -2,6 +2,7 @@
 
 Una pagina sola, scritta solo in HTML e CSS, senza JavaScript, che raccoglie quello che si è visto nel modulo 2 a partire da un testo: *Diluvio Universale* di Giacomo Leopardi.
 
+Indirizzo: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-2/
 | Sezione della pagina | Lezione | Che cosa mostra |
 | --- | --- | --- |
 | La scheda | 6 | I metadati descrittivi e il testo, con i versi numerati dal CSS; lo schema e i dati completi da scaricare |
