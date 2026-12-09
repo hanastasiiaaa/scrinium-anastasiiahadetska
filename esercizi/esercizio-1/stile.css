@@ -1,4 +1,4 @@
-//* =====================================================================
+/* =====================================================================
    Lo stile delle schede di «Alla sera» e «Studio di figura maschile».
    I colori e i caratteri sono scritti una volta sola, come variabili:
    per cambiarli basta cambiare queste righe.
@@ -13,6 +13,7 @@
   --testo: 'EB Garamond', Georgia, serif;
   --interfaccia: 'Work Sans', Verdana, sans-serif;
 }
+
 
 
 /* La pagina */

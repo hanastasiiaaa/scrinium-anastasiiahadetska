@@ -2,7 +2,8 @@
 
 Due pagine HTML con lo stesso foglio di stile esterno e lo stesso schema: la scheda di un testo (*Alla sera* di Ugo Foscolo) e quella di un oggetto con immagine (*Studio di figura maschile* di ambito carraccesco).
 
-Indirizzo: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-1/
+Indirizzo: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska
+/esercizi/esercizio-1/
 
 | File | Che cosa contiene |
 | --- | --- |
