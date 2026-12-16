@@ -22,8 +22,8 @@ Indirizzo del sito: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/
 ## Fonti
 
 - [Paolo Uccello, *Battaglia di San Romano (Disarcionamento di Bernardino della Ciarda)*: Gallerie degli Uffizi, Firenze (inv. 1890 n. 479)](https://www.uffizi.it/opere/battaglia-di-san-romano#descrizione)
-- Jacques Callot, *L'impiccagione (La Pendaison)*, da *Les Grandes Misères de la guerre*: The Metropolitan Museum of Art, New York
-- Francisco Goya, *Il 3 maggio 1808 (El tres de mayo de 1808 en Madrid)*: Museo Nacional del Prado, Madrid (cat. P000749); riproduzione fotografica da Wikimedia Commons, Pubblico dominio
-- Eugène Delacroix, *La Libertà che guida il popolo*: Musée du Louvre, Parigi (inv. RF 129)
-- John Singer Sargent, *Gassed*: Imperial War Museums, Londra (cat. Art.IWM ART 1460)
-- I testi di Torquato Tasso (*Gerusalemme liberata*, 1581), Giacomo Leopardi (*All'Italia*, 1818) e Alessandro Manzoni (*Adelchi*, 1822) sono di pubblico dominio (Wikisource)
+- [Jacques Callot, *L'impiccagione (La Pendaison)*, da *Les Grandes Misères de la guerre*: The Metropolitan Museum of Art, New York](https://www.metmuseum.org/art/collection/search/420819)
+- [Francisco Goya, *Il 3 maggio 1808 (El tres de mayo de 1808 en Madrid)*: Museo Nacional del Prado, Madrid (cat. P000749)](https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/7665596f-fa9a-4349-a8dc-b5cd9aaeaeda); [riproduzione fotografica da Wikimedia Commons, Pubblico dominio](https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg)
+- [Eugène Delacroix, *La Libertà che guida il popolo*: Musée du Louvre, Parigi (inv. RF 129)](https://collections.louvre.fr/en/ark:/53355/cl010065872)
+- [John Singer Sargent, *Gassed*: Imperial War Museums, Londra (cat. Art.IWM ART 1460)](https://memorials.iwm.org.uk/memorial/82025)
+- I testi di Torquato Tasso ([*Gerusalemme liberata*](https://it.wikisource.org/wiki/Gerusalemme_liberata/Canto_primo), 1581), Giacomo Leopardi ([*All'Italia*](https://it.wikisource.org/wiki/Canti_(Leopardi_-_Donati)/I._All%27Italia), 1818) e Alessandro Manzoni ([*Adelchi*](https://it.wikisource.org/wiki/Coro_(Adelchi,_atto_III)_(Lucas)), 1822) sono di pubblico dominio (Wikisource)
