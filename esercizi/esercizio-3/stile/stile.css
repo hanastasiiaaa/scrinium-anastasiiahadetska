@@ -1,0 +1,147 @@
+/* =====================================================================
+   LO STILE DEL CATALOGO — Esercizio 3: «La guerra tra parole e immagini»
+   Palette ispirata a pietra, ferro e cremisi storico; caratteri Lora,
+   Crimson Pro e Inter; intestazione con marchio a sinistra e menu a destra.
+   ===================================================================== */
+
+:root {
+  --sfondo: #F4F2EE;      /* pietra chiara */
+  --carta: #FFFFFF;       /* superficie bianca */
+  --rilievo: #E9E5DD;     /* rilievo al passaggio del mouse */
+  --inchiostro: #1F2328;  /* ferro scuro */
+  --tenue: #596069;       /* grigio ardesia */
+  --filetto: #D4CFC7;     /* bordi */
+  --oggetti: #8B2626;     /* cremisi: le opere d'arte */
+  --testi: #2F5266;       /* blu acciaio: i testi */
+  --passo: #9E6B24;       /* bronzo: dettagli e passi collegati */
+  --titoli: 'Lora', Georgia, serif;
+  --versi: 'Crimson Pro', Georgia, serif;
+  --interfaccia: 'Inter', Verdana, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sfondo); color: var(--inchiostro); font-family: var(--interfaccia); font-size: 16.5px; line-height: 1.6; }
+a { color: var(--oggetti); }
+:focus-visible { outline: 3px solid var(--passo); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--titoli); font-weight: 700; line-height: 1.2; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: 0 0 .4em; }
+h2 { font-size: 1.1rem; margin: 2em 0 .7em; color: var(--oggetti); text-transform: uppercase; letter-spacing: .1em; }
+.contenitore { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+.tenue { color: var(--tenue); }
+
+/* Intestazione */
+header { padding: 26px 0 18px; margin-bottom: 36px; border-bottom: 2px solid var(--inchiostro); background: var(--carta); }
+header .contenitore { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; }
+.marchio { font-family: var(--titoli); font-size: clamp(1.45rem, 3.4vw, 2.1rem); font-weight: 700; color: var(--inchiostro); text-decoration: none; }
+#sottotitolo { margin: 0; color: var(--tenue); font-family: var(--versi); font-style: italic; font-size: 1.2rem; flex-basis: 100%; order: 3; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; order: 2; }
+nav a { color: var(--inchiostro); text-decoration: none; font-size: .84rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; border-bottom: 2px solid transparent; padding: 4px 10px; }
+nav a:hover { border-bottom-color: var(--oggetti); color: var(--oggetti); }
+
+/* Pagina di presentazione */
+.apertura { display: grid; grid-template-columns: 1fr 1.25fr; align-items: center; gap: 36px; padding: 12px 0 44px; border-bottom: 1px solid var(--filetto); }
+.incipit { background: var(--carta); border: 1px solid var(--filetto); border-left: 5px solid var(--oggetti); padding: 26px 28px; }
+.incipit .tenue { font-size: .9rem; margin: 0; }
+.versi { font-family: var(--versi); font-style: italic; font-size: clamp(1.45rem, 2.8vw, 2rem); line-height: 1.35; margin: 0 0 12px; color: var(--inchiostro); }
+.lede { font-family: var(--versi); font-size: 1.35rem; color: var(--tenue); margin-top: 0; }
+.pulsante { display: inline-block; background: var(--oggetti); color: var(--carta); text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: .84rem; padding: 12px 24px; border: 2px solid var(--oggetti); }
+.pulsante:hover { background: transparent; color: var(--oggetti); }
+.numeri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+.numero { display: flex; flex-direction: column; align-items: center; gap: 2px; text-decoration: none; color: var(--tenue); background: var(--carta); padding: 14px 8px; border: 1px solid var(--filetto); border-top: 4px solid var(--oggetti); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
+.numero.testi { border-top-color: var(--testi); }
+.numero.collegati { border-top-color: var(--passo); }
+.numero b { font-family: var(--titoli); font-size: 2.2rem; line-height: 1.1; color: var(--inchiostro); }
+.percorsi, .nota { padding: 8px 0 24px; }
+.tre { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.tre a { display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--inchiostro); padding: 20px; background: var(--carta); border: 1px solid var(--filetto); }
+.tre a:hover { background: var(--rilievo); border-color: var(--oggetti); }
+.tre strong { font-family: var(--titoli); font-size: 1.1rem; color: var(--oggetti); }
+.tre span { color: var(--tenue); font-size: .95rem; }
+.nota { border-top: 1px solid var(--filetto); margin-top: 12px; }
+.nota p { max-width: 72ch; }
+
+/* Immagini */
+img { max-width: 100%; height: auto; }
+.miniatura { display: block; text-decoration: none; }
+.miniatura img, .miniatura .segnaposto {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: block;
+}
+/* MODIFICA: l'immagine entra tutta nel quadrato senza essere tagliata */
+.miniatura img {
+  object-fit: contain;
+  background: var(--rilievo);
+}
+.segnaposto { display: flex; align-items: flex-end; overflow: hidden; padding: 12px; background: rgba(139, 38, 38, .09); color: var(--oggetti); }
+.segnaposto.testo { background: rgba(47, 82, 102, .09); color: var(--testi); }
+.segnaposto span { font-family: var(--versi); font-style: italic; font-size: 1.05rem; line-height: 1.25; color: var(--inchiostro); }
+.figura { margin: 0 0 28px; }
+/* MODIFICA: nella pagina del record l'immagine si vede intera con le sue proporzioni */
+.figura img { display: block; max-width: 100%; max-height: 70vh; width: auto; height: auto; border: 1px solid var(--filetto); background: var(--carta); }
+.figura .segnaposto { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--filetto); }
+.figura figcaption { font-size: .85rem; color: var(--tenue); margin-top: 8px; font-style: italic; }
+
+/* Pagina dei dati */
+textarea#esportati { width: 100%; min-height: 240px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; padding: 12px; border: 1px solid var(--filetto); background: var(--carta); color: var(--inchiostro); }
+button { font: inherit; font-size: .82rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; padding: 7px 16px; border: 1px solid var(--oggetti); background: var(--carta); color: var(--oggetti); cursor: pointer; }
+button:hover { background: var(--oggetti); color: var(--carta); }
+
+/* Filtri */
+.filtri { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px; padding: 16px; background: var(--carta); border: 1px solid var(--filetto); }
+.filtri label { display: flex; flex-direction: column; gap: 4px; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); flex: 1 1 200px; }
+input, select { font: inherit; font-size: .95rem; text-transform: none; letter-spacing: 0; padding: 8px 10px; border: 1px solid var(--filetto); background: var(--sfondo); color: var(--inchiostro); }
+
+/* Schede del catalogo */
+.griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: 16px; }
+.scheda { display: flow-root; background: var(--carta); border: 1px solid var(--filetto); border-left: 5px solid var(--oggetti); padding: 14px; }
+.scheda.testo { border-left-color: var(--testi); }
+.scheda:hover { background: var(--rilievo); }
+.scheda .miniatura { float: left; width: 125px; margin-right: 18px; }
+.scheda h3 { margin: 2px 0 4px; font-size: 1.08rem; }
+.scheda h3 a { color: var(--inchiostro); text-decoration: none; }
+.scheda h3 a:hover { color: var(--oggetti); }
+.scheda p { margin: 0; }
+.etichetta { font-size: .75rem; font-weight: 600; color: var(--tenue); text-transform: uppercase; letter-spacing: .08em; }
+.vuoto { padding: 32px; border: 1px dashed var(--filetto); text-align: center; }
+
+/* Scheda di un record */
+.descrizione { font-family: var(--versi); font-size: 1.45rem; line-height: 1.45; max-width: 62ch; color: var(--tenue); }
+.dettaglio { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; }
+.dettaglio > div { min-width: 0; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; border-top: 2px solid var(--inchiostro); padding-top: 16px; }
+dt { color: var(--tenue); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; padding-top: 3px; }
+dd { margin: 0; }
+div.testo:not(.segnaposto) { font-family: var(--versi); font-size: 1.45rem; line-height: 1.6; margin-bottom: 28px; padding: 24px 28px; background: var(--carta); border: 1px solid var(--filetto); }
+.verso { display: block; }
+div.testo:not(.segnaposto) .verso:first-child::first-letter { font-family: var(--titoli); font-size: 3.1em; line-height: .8; float: left; margin: 6px 10px 0 0; color: var(--oggetti); }
+.stacco { display: block; height: .7em; }
+.passo { color: inherit; text-decoration: none; border-bottom: 2px solid var(--passo); background: rgba(158, 107, 36, .16); }
+.collegamenti { list-style: none; padding-left: 0; }
+.collegamenti li { margin-bottom: 14px; padding-left: 16px; border-left: 3px solid var(--passo); }
+pre { background: var(--carta); color: var(--inchiostro); padding: 16px; border: 1px solid var(--filetto); overflow-x: auto; font-size: .78rem; }
+
+/* Tabelle */
+.tabella { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--carta); }
+th { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--oggetti); }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--filetto); vertical-align: top; }
+tr:hover td { background: var(--rilievo); }
+
+/* Riquadri */
+.riquadro { background: var(--carta); border: 1px solid var(--passo); padding: 4px 22px 16px; margin: 0 0 28px; }
+.riquadro h2 { margin-top: .9em; }
+.azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.segnale-tei { display: inline-block; margin: 6px 0; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; background: var(--testi); color: var(--carta); padding: 2px 10px; }
+
+/* Piè di pagina */
+footer { margin-top: 72px; border-top: 2px solid var(--inchiostro); background: var(--carta); padding: 24px 0; color: var(--tenue); font-size: .88rem; }
+footer .contenitore { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+footer p { margin: 0; }
+footer nav { margin-top: 0; }
+footer nav a { color: var(--oggetti); border: 0; text-transform: none; letter-spacing: 0; font-size: .88rem; }
+
+@media (max-width: 760px) {
+  .apertura, .dettaglio, .tre, .griglia { grid-template-columns: 1fr; }
+  .scheda .miniatura { width: 96px; }
+}

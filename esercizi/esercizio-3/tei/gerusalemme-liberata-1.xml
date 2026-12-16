@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="gerusalemme-liberata-1.css"?>
+<!--
+  Gerusalemme liberata, Canto I, ottave 1-3 (vv. 1-24), codificato in XML/TEI.
+  È il record TXT-0001 dell'esercizio 3. Il primo verso è collegato
+  alla Battaglia di San Romano di Paolo Uccello (OGG-0001).
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gerusalemme liberata, Canto I, ottave 1–3: edizione digitale codificata in TEI</title>
+        <author>Torquato Tasso</author>
+        <respStmt>
+          <resp>Codifica TEI</resp>
+          <name>Anastasiia Hadetska</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>La guerra tra parole e immagini, esercizio 3</publisher>
+        <idno type="URI">https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-3/id/TXT-0001</idno>
+        <availability>
+          <licence target="https://creativecommons.org/publicdomain/mark/1.0/">Il testo è di pubblico dominio.</licence>
+        </availability>
+        <date when="2026">2026</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><author>Torquato Tasso</author>, <title level="m">Gerusalemme liberata</title>, <pubPlace>Ferrara</pubPlace>, <date when="1581">1581</date>, Canto I, ottave 1–3.</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="tipi-collegamento">
+          <category xml:id="evoca"><catDesc>Il testo nomina o descrive l'oggetto</catDesc></category>
+          <category xml:id="illustra"><catDesc>L'oggetto raffigura un tema o un passo del testo</catDesc></category>
+          <category xml:id="motivo"><catDesc>Testo e oggetto condividono un motivo</catDesc></category>
+          <category xml:id="contesto"><catDesc>Testo e oggetto condividono un contesto</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation><date when="1581">1581</date></creation>
+      <langUsage><language ident="it">Italiano</language></langUsage>
+      <textClass><keywords><term>crociata</term><term>armi</term><term>poema epico</term></keywords></textClass>
+    </profileDesc>
+  </teiHeader>
+
+  <standOff>
+    <listObject>
+      <object xml:id="OGG-0001">
+        <objectIdentifier>
+          <objectName>Battaglia di San Romano (Disarcionamento di Bernardino della Ciarda)</objectName>
+          <idno type="URI">https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-3/id/OGG-0001</idno>
+        </objectIdentifier>
+        <p><persName>Paolo Uccello</persName>, <date when="1438">1438 circa</date>, tempera su tavola;
+          <placeName>Firenze</placeName>, Gallerie degli Uffizi (inv. 1890 n. 479).</p>
+      </object>
+    </listObject>
+    <listRelation>
+      <relation xml:id="COL-0001" name="motivo" ana="#motivo" active="#incipit" passive="#OGG-0001">
+        <desc>Sia il proemio tassiano sia la tavola di Paolo Uccello celebrano l'epica delle armi e l'ideale cavalleresco rinascimentale.</desc>
+      </relation>
+    </listRelation>
+  </standOff>
+
+  <text>
+    <body>
+      <div type="canto" n="I">
+        <head>Gerusalemme liberata, Canto I (ottave 1–3)</head>
+        <lg type="ottava" n="1">
+          <l n="1"><seg xml:id="incipit"><rs type="oggetto" ref="#OGG-0001" ana="#motivo">Canto l'arme pietose e 'l capitano</rs></seg></l>
+          <l n="2">che 'l gran sepolcro liberò di Cristo.</l>
+          <l n="3">Molto egli oprò co 'l senno e con la mano,</l>
+          <l n="4">molto soffrì nel glorioso acquisto;</l>
+          <l n="5">e in van l'Inferno vi s'oppose, e in vano</l>
+          <l n="6">s'armò d'Asia e di Libia il popol misto.</l>
+          <l n="7">Il Ciel gli diè favore, e sotto a i santi</l>
+          <l n="8">segni ridusse i suoi compagni erranti.</l>
+        </lg>
+        <lg type="ottava" n="2">
+          <l n="9">O Musa, tu che di caduchi allori</l>
+          <l n="10">non circondi la fronte in Elicona,</l>
+          <l n="11">ma su nel cielo infra i beati cori</l>
+          <l n="12">hai di stelle immortali aurea corona,</l>
+          <l n="13">tu spira al petto mio celesti ardori,</l>
+          <l n="14">tu rischiara il mio canto, e tu perdona</l>
+          <l n="15">s'intesso fregi al ver, s'adorno in parte</l>
+          <l n="16">d'altri diletti, che de' tuoi, le carte.</l>
+        </lg>
+        <lg type="ottava" n="3">
+          <l n="17">Sai che là corre il mondo ove più versi</l>
+          <l n="18">di sue dolcezze il lusinghier Parnaso,</l>
+          <l n="19">e che 'l vero, condito in molli versi,</l>
+          <l n="20">i più schivi allettando ha persuaso.</l>
+          <l n="21">Così a l'egro fanciul porgiamo aspersi</l>
+          <l n="22">di soavi licor gli orli del vaso:</l>
+          <l n="23">succhi amari ingannato intanto ei beve,</l>
+          <l n="24">e da l'inganno suo vita riceve.</l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

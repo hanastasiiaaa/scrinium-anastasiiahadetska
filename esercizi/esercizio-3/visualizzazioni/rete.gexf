@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <meta><creator>Scrinium, esercizio 3</creator><description>Rete dei record di «La guerra tra parole e immagini»: record, soggetti e collegamenti, da dati/dati.js</description></meta>
+  <graph defaultedgetype="undirected">
+    <attributes class="node">
+      <attribute id="tipo" title="tipo" type="string"/>
+      <attribute id="tipologia" title="tipologia" type="string"/>
+      <attribute id="anno" title="anno" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="relazione" title="relazione" type="string"/>
+      <attribute id="nota" title="nota" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="OGG-0001" label="Battaglia di San Romano (Disarcionamento di Bernardino della Ciarda)"><attvalues><attvalue for="tipo" value="oggetto"/><attvalue for="tipologia" value="Dipinto"/><attvalue for="anno" value="1438"/></attvalues><viz:color r="139" g="38" b="38"/><viz:size value="14"/><viz:position x="220.0" y="-180.0" z="0"/></node>
+      <node id="OGG-0002" label="La Pendaison (L'impiccagione), da Les Misères et les Mal-Heures de la Guerre, tav. 11"><attvalues><attvalue for="tipo" value="oggetto"/><attvalue for="tipologia" value="Incisione"/><attvalue for="anno" value="1633"/></attvalues><viz:color r="139" g="38" b="38"/><viz:size value="14"/><viz:position x="210.0" y="-480.0" z="0"/></node>
+      <node id="OGG-0003" label="Il 3 maggio 1808 (El tres de mayo de 1808 en Madrid)"><attvalues><attvalue for="tipo" value="oggetto"/><attvalue for="tipologia" value="Dipinto"/><attvalue for="anno" value="1814"/></attvalues><viz:color r="139" g="38" b="38"/><viz:size value="14"/><viz:position x="630.0" y="-140.0" z="0"/></node>
+      <node id="OGG-0004" label="La Libertà che guida il popolo (La Liberté guidant le peuple)"><attvalues><attvalue for="tipo" value="oggetto"/><attvalue for="tipologia" value="Dipinto"/><attvalue for="anno" value="1830"/></attvalues><viz:color r="139" g="38" b="38"/><viz:size value="14"/><viz:position x="920.0" y="-220.0" z="0"/></node>
+      <node id="OGG-0005" label="Gassed (Gasati)"><attvalues><attvalue for="tipo" value="oggetto"/><attvalue for="tipologia" value="Dipinto"/><attvalue for="anno" value="1919"/></attvalues><viz:color r="139" g="38" b="38"/><viz:size value="14"/><viz:position x="560.0" y="-510.0" z="0"/></node>
+      <node id="TXT-0001" label="Gerusalemme liberata, Canto I, ottave 1–3"><attvalues><attvalue for="tipo" value="testo"/><attvalue for="tipologia" value="Poema"/><attvalue for="anno" value="1581"/></attvalues><viz:color r="47" g="82" b="102"/><viz:size value="14"/><viz:position x="390.0" y="-230.0" z="0"/></node>
+      <node id="TXT-0002" label="All'Italia, vv. 1–20"><attvalues><attvalue for="tipo" value="testo"/><attvalue for="tipologia" value="Lirica"/><attvalue for="anno" value="1818"/></attvalues><viz:color r="47" g="82" b="102"/><viz:size value="14"/><viz:position x="760.0" y="-260.0" z="0"/></node>
+      <node id="TXT-0003" label="Adelchi, Atto III, Coro («Dagli atrii muscosi, dai Fori cadenti»), vv. 1–24"><attvalues><attvalue for="tipo" value="testo"/><attvalue for="tipologia" value="Tragedia"/><attvalue for="anno" value="1822"/></attvalues><viz:color r="47" g="82" b="102"/><viz:size value="14"/><viz:position x="390.0" y="-440.0" z="0"/></node>
+      <node id="S:battaglia" label="battaglia"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="110.0" y="-120.0" z="0"/></node>
+      <node id="S:cavalieri" label="cavalieri"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="100.0" y="-190.0" z="0"/></node>
+      <node id="S:Rinascimento" label="Rinascimento"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="150.0" y="-260.0" z="0"/></node>
+      <node id="S:guerra dei Trent'anni" label="guerra dei Trent'anni"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="100.0" y="-430.0" z="0"/></node>
+      <node id="S:violenze" label="violenze"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="95.0" y="-500.0" z="0"/></node>
+      <node id="S:soldati" label="soldati"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="145.0" y="-565.0" z="0"/></node>
+      <node id="S:fucilazione" label="fucilazione"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="530.0" y="-80.0" z="0"/></node>
+      <node id="S:guerre napoleoniche" label="guerre napoleoniche"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="635.0" y="-55.0" z="0"/></node>
+      <node id="S:resistenza" label="resistenza"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="730.0" y="-85.0" z="0"/></node>
+      <node id="S:rivoluzione" label="rivoluzione"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="1025.0" y="-175.0" z="0"/></node>
+      <node id="S:barricate" label="barricate"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="1035.0" y="-255.0" z="0"/></node>
+      <node id="S:patria" label="patria"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="10"/><viz:position x="855.0" y="-185.0" z="0"/></node>
+      <node id="S:Prima guerra mondiale" label="Prima guerra mondiale"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="515.0" y="-595.0" z="0"/></node>
+      <node id="S:feriti" label="feriti"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="615.0" y="-595.0" z="0"/></node>
+      <node id="S:fronte occidentale" label="fronte occidentale"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="680.0" y="-535.0" z="0"/></node>
+      <node id="S:crociata" label="crociata"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="470.0" y="-165.0" z="0"/></node>
+      <node id="S:armi" label="armi"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="495.0" y="-235.0" z="0"/></node>
+      <node id="S:poema epico" label="poema epico"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="445.0" y="-305.0" z="0"/></node>
+      <node id="S:rovine" label="rovine"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="735.0" y="-355.0" z="0"/></node>
+      <node id="S:servitù" label="servitù"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="845.0" y="-345.0" z="0"/></node>
+      <node id="S:invasione" label="invasione"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="330.0" y="-360.0" z="0"/></node>
+      <node id="S:popoli" label="popoli"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="465.0" y="-395.0" z="0"/></node>
+      <node id="S:sconfitta" label="sconfitta"><attvalues><attvalue for="tipo" value="soggetto"/><attvalue for="tipologia" value=""/></attvalues><viz:color r="158" g="107" b="36"/><viz:size value="6"/><viz:position x="360.0" y="-535.0" z="0"/></node>
+    </nodes>
+    <edges>
+      <edge id="e0" source="OGG-0001" target="S:battaglia" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e1" source="OGG-0001" target="S:cavalieri" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e2" source="OGG-0001" target="S:Rinascimento" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e3" source="OGG-0002" target="S:guerra dei Trent'anni" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e4" source="OGG-0002" target="S:violenze" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e5" source="OGG-0002" target="S:soldati" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e6" source="OGG-0003" target="S:fucilazione" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e7" source="OGG-0003" target="S:guerre napoleoniche" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e8" source="OGG-0003" target="S:resistenza" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e9" source="OGG-0004" target="S:rivoluzione" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e10" source="OGG-0004" target="S:barricate" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e11" source="OGG-0004" target="S:patria" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e12" source="OGG-0005" target="S:Prima guerra mondiale" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e13" source="OGG-0005" target="S:feriti" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e14" source="OGG-0005" target="S:fronte occidentale" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e15" source="TXT-0001" target="S:crociata" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e16" source="TXT-0001" target="S:armi" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e17" source="TXT-0001" target="S:poema epico" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e18" source="TXT-0002" target="S:patria" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e19" source="TXT-0002" target="S:rovine" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e20" source="TXT-0002" target="S:servitù" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e21" source="TXT-0003" target="S:invasione" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e22" source="TXT-0003" target="S:popoli" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e23" source="TXT-0003" target="S:sconfitta" weight="1"><attvalues><attvalue for="relazione" value="soggetto"/></attvalues></edge>
+      <edge id="e24" source="TXT-0001" target="OGG-0001" weight="4"><attvalues><attvalue for="relazione" value="motivo"/><attvalue for="nota" value="Sia il proemio tassiano sia la tavola di Paolo Uccello celebrano l'epica delle armi e l'ideale cavalleresco rinascimentale."/></attvalues></edge>
+      <edge id="e25" source="TXT-0002" target="OGG-0003" weight="4"><attvalues><attvalue for="relazione" value="contesto"/><attvalue for="nota" value="Entrambe le opere nascono nell'Europa post-napoleonica e denunciano le ferite lasciate dagli eserciti invasori sui popoli."/></attvalues></edge>
+      <edge id="e26" source="TXT-0002" target="OGG-0004" weight="4"><attvalues><attvalue for="relazione" value="motivo"/><attvalue for="nota" value="Come Delacroix personifica la Libertà che guida il popolo, Leopardi raffigura l'Italia come una figura femminile ferita e incatenata."/></attvalues></edge>
+      <edge id="e27" source="TXT-0003" target="OGG-0002" weight="4"><attvalues><attvalue for="relazione" value="motivo"/><attvalue for="nota" value="Sia Manzoni sia Callot spostano lo sguardo dai condottieri alle popolazioni inermi travolte dal passaggio degli eserciti."/></attvalues></edge>
+      <edge id="e28" source="TXT-0003" target="OGG-0005" weight="4"><attvalues><attvalue for="relazione" value="motivo"/><attvalue for="nota" value="La rotta dei guerrieri descritta nel coro dell'Adelchi risuona nella processione silenziosa dei soldati feriti dipinta da Sargent."/></attvalues></edge>
+    </edges>
+  </graph>
+</gexf>
