@@ -2,7 +2,7 @@
 
 Il kit di Scrinium adattato a una piccola collezione: cinque opere d'arte e tre testi della letteratura italiana sul tema della guerra, con cinque collegamenti motivati.
 
-Indirizzo del sito: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-3/
+Indirizzo del sito: (https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/esercizi/esercizio-3/)
 
 ## Che cosa è stato fatto, punto per punto
 
