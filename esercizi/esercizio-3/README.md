@@ -21,7 +21,7 @@ Indirizzo del sito: https://hanastasiiaaa.github.io/scrinium-anastasiiahadetska/
 
 ## Fonti
 
-- Paolo Uccello, *Battaglia di San Romano (Disarcionamento di Bernardino della Ciarda)*: Gallerie degli Uffizi, Firenze (inv. 1890 n. 479)
+- (Paolo Uccello, *Battaglia di San Romano (Disarcionamento di Bernardino della Ciarda)*: Gallerie degli Uffizi, Firenze (inv. 1890 n. 479))[https://www.uffizi.it/opere/battaglia-di-san-romano#descrizione]
 - Jacques Callot, *L'impiccagione (La Pendaison)*, da *Les Grandes Misères de la guerre*: The Metropolitan Museum of Art, New York
 - Francisco Goya, *Il 3 maggio 1808 (El tres de mayo de 1808 en Madrid)*: Museo Nacional del Prado, Madrid (cat. P000749); riproduzione fotografica da Wikimedia Commons, Pubblico dominio
 - Eugène Delacroix, *La Libertà che guida il popolo*: Musée du Louvre, Parigi (inv. RF 129)
